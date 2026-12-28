@@ -13,8 +13,8 @@ public class EventLibrary {
             new LifeEvent(
                 "Stray Dog",
                 "You found a stray dog on the street.",
-                6,
-                6,
+                4,
+                25,
                 List.of(
                     new Choice(
                         "Pet it",
@@ -40,13 +40,14 @@ public class EventLibrary {
                         0,
                         0
                     )
-                )
+                ),
+                true
             ),
             new LifeEvent(
                 "School Party",
                 "You were invited to a school party. Your friends ask if you're going.",
                 12, 
-                12,
+                18,
                 List.of(
                     new Choice(
                         "Agree and go",
@@ -72,7 +73,8 @@ public class EventLibrary {
                         0,
                         0
                     )
-                )
+                ),
+                true
             )
         );
     } 

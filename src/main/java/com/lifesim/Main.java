@@ -13,7 +13,7 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         GameEngine gameEngine = new GameEngine();
         
-        while (gameEngine.getPlayer().getAge() < 100) {
+        while (!gameEngine.isGameOver()) {
             System.out.println("\n" + gameEngine.getPlayer());
             System.out.println("1. Age up (+1 year)");
             System.out.println("2. Quit");
@@ -47,6 +47,9 @@ public class Main {
             } else {
                 System.out.println("Invalid choice, try again.");
             }
+        }
+        if (gameEngine.isGameOver()) {
+            System.out.println(gameEngine.getEndingSummary());
         }
         scanner.close();
     }

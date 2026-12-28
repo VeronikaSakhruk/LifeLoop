@@ -1,7 +1,9 @@
 package com.lifesim.engine;
 
+import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 
 import com.lifesim.data.EventLibrary;
 import com.lifesim.model.Choice;
@@ -11,6 +13,7 @@ import com.lifesim.model.Player;
 public class GameEngine {
     private Player player;
     private EventLibrary eventLibrary;
+    private final Set<String> seenEvents = new HashSet<>();
 
     public GameEngine() {
         player = new Player();
@@ -22,14 +25,23 @@ public class GameEngine {
     }
 
     public Optional<LifeEvent> pickEventForCurrentAge() {
-        List<LifeEvent> availableEvents = eventLibrary.getEventsForAge(player.getAge());
+        List<LifeEvent> availableEvents = eventLibrary.getEventsForAge(player.getAge())
+                .stream()
+                .filter(event -> !seenEvents.contains(event.title()))
+                .toList();
 
         if(availableEvents.isEmpty()) {
             return Optional.empty();
         }
 
-        int randomIndex = (int)(Math.random() * availableEvents.size());
-        return Optional.of(availableEvents.get(randomIndex));
+        int randomIndex = (int) (Math.random() * availableEvents.size());
+        LifeEvent chosenEvent = availableEvents.get(randomIndex);
+
+        if (!chosenEvent.repeatable()) {
+            seenEvents.add(chosenEvent.title());
+        }
+
+        return Optional.of(chosenEvent);
     }
 
     public void applyChoice(Choice choice) {
@@ -41,5 +53,19 @@ public class GameEngine {
 
     public void ageUp() {
         player.ageUp();
+    }
+
+    public boolean isGameOver() {
+        return player.getHealth() <= 0 || player.getAge() >= 100;
+    }
+
+    public String getEndingSummary() {
+        if (player.getHealth() <= 0) {
+            return "You passed away due to poor health at the age of " + player.getAge() + ".";
+        } else if (player.getAge() == 100) {
+            return "You lived a peaceful life and died out of old age.";
+        } else {
+            return "";
+        }
     }
 }
