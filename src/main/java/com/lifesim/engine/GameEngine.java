@@ -14,6 +14,7 @@ public class GameEngine {
     private Player player;
     private EventLibrary eventLibrary;
     private final Set<String> seenEvents = new HashSet<>();
+    private static final double EVENT_CHANCE = 0.3;
 
     public GameEngine() {
         player = new Player();
@@ -25,6 +26,12 @@ public class GameEngine {
     }
 
     public Optional<LifeEvent> pickEventForCurrentAge() {
+        double randomEventChance = Math.random();
+
+        if(randomEventChance > EVENT_CHANCE) {
+            return Optional.empty();
+        }
+
         List<LifeEvent> availableEvents = eventLibrary.getEventsForAge(player.getAge())
                 .stream()
                 .filter(event -> !seenEvents.contains(event.title()))
