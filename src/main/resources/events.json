@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Stray Dog",
+    "description": "You found a stray dog on the street.",
+    "minAge": 4,
+    "maxAge": 25,
+    "repeatable": true,
+    "choices": [
+      {
+        "text": "Pet it",
+        "outcomeText": "It barked at you, and you got scared.",
+        "healthChange": -4,
+        "happinessChange": -15,
+        "smartsChange": 0,
+        "looksChange": 0
+      },
+      {
+        "text": "Throw some food at it",
+        "outcomeText": "The dog ate the food and wiggled its tail at you.",
+        "healthChange": 0,
+        "happinessChange": 15,
+        "smartsChange": 2,
+        "looksChange": 0
+      },
+      {
+        "text": "Walk away",
+        "outcomeText": "You walked away and never saw the dog again.",
+        "healthChange": 0,
+        "happinessChange": 0,
+        "smartsChange": 0,
+        "looksChange": 0
+      }
+    ]
+  },
+  {
+    "title": "School Party",
+    "description": "You were invited to a school party. Your friends ask if you're going.",
+    "minAge": 12,
+    "maxAge": 18,
+    "repeatable": true,
+    "choices": [
+      {
+        "text": "Agree and go",
+        "outcomeText": "You went to the party and had fun with your friends.",
+        "healthChange": 0,
+        "happinessChange": 20,
+        "smartsChange": 0,
+        "looksChange": 0
+      },
+      {
+        "text": "Stay at home and study",
+        "outcomeText": "You stayed at home and improved your counting skills.",
+        "healthChange": 0,
+        "happinessChange": -5,
+        "smartsChange": 5,
+        "looksChange": 0
+      },
+      {
+        "text": "Ask parents for permission",
+        "outcomeText": "You asked your parents for permission and they refused. You stayed at home and received photos of the party from your friends",
+        "healthChange": 0,
+        "happinessChange": -10,
+        "smartsChange": 0,
+        "looksChange": 0
+      }
+    ]
+  }
+]
