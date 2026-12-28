@@ -1,22 +1,22 @@
 [
   {
     "title": "Stray Dog",
-    "description": "You found a stray dog on the street.",
+    "description": "A scruffy stray dog is hanging around the street, staring straight at you.",
     "minAge": 4,
     "maxAge": 25,
     "repeatable": true,
     "choices": [
       {
         "text": "Pet it",
-        "outcomeText": "It barked at you, and you got scared.",
+        "outcomeText": "It barked loudly and snapped at your hand. You ran away scared.",
         "healthChange": -4,
-        "happinessChange": -15,
-        "smartsChange": 0,
+        "happinessChange": -12,
+        "smartsChange": -1,
         "looksChange": 0
       },
       {
-        "text": "Throw some food at it",
-        "outcomeText": "The dog ate the food and wiggled its tail at you.",
+        "text": "Give it some food",
+        "outcomeText": "The dog scarfed down the food and wagged its tail happily.",
         "healthChange": 0,
         "happinessChange": 15,
         "smartsChange": 2,
@@ -24,44 +24,440 @@
       },
       {
         "text": "Walk away",
-        "outcomeText": "You walked away and never saw the dog again.",
+        "outcomeText": "You kept walking and never saw the dog again.",
         "healthChange": 0,
-        "happinessChange": 0,
+        "happinessChange": -2,
+        "smartsChange": 1,
+        "looksChange": 0
+      }
+    ]
+  },
+  {
+    "title": "Lost Tooth",
+    "description": "One of your baby teeth finally wiggled loose and popped right out.",
+    "minAge": 5,
+    "maxAge": 11,
+    "repeatable": true,
+    "choices": [
+      {
+        "text": "Put it under the pillow",
+        "outcomeText": "You woke up to find a crisp bill under your pillow. The Tooth Fairy is real!",
+        "healthChange": 1,
+        "happinessChange": 20,
+        "smartsChange": 0,
+        "looksChange": 0
+      },
+      {
+        "text": "Try to shove it back in",
+        "outcomeText": "That was a terrible idea. Your gums bled and you still lost the tooth.",
+        "healthChange": -4,
+        "happinessChange": -10,
+        "smartsChange": -3,
+        "looksChange": -2
+      },
+      {
+        "text": "Give it to your mom",
+        "outcomeText": "She congratulated you and booked a quick dental checkup just to be safe.",
+        "healthChange": 5,
+        "happinessChange": 5,
+        "smartsChange": 4,
+        "looksChange": 2
+      }
+    ]
+  },
+  {
+    "title": "First Day of School",
+    "description": "You're starting school for the first time. Your backpack feels heavier than you are.",
+    "minAge": 6,
+    "maxAge": 6,
+    "repeatable": false,
+    "choices": [
+      {
+        "text": "Listen closely to the teacher",
+        "outcomeText": "You paid attention and picked up a bunch of new things right away.",
+        "healthChange": 0,
+        "happinessChange": 8,
+        "smartsChange": 6,
+        "looksChange": 0
+      },
+      {
+        "text": "Make new friends",
+        "outcomeText": "You chatted up your classmates and instantly found a crew to sit with.",
+        "healthChange": 0,
+        "happinessChange": 20,
+        "smartsChange": 0,
+        "looksChange": 1
+      },
+      {
+        "text": "Wander around the hallway",
+        "outcomeText": "You explored the building, got lost, and missed the bell.",
+        "healthChange": 0,
+        "happinessChange": -10,
+        "smartsChange": -3,
+        "looksChange": 0
+      }
+    ]
+  },
+  {
+    "title": "First Crush",
+    "description": "You can't stop thinking about someone in your class. They just smiled at you.",
+    "minAge": 10,
+    "maxAge": 15,
+    "repeatable": false,
+    "choices": [
+      {
+        "text": "Pass them a note",
+        "outcomeText": "They smiled and wrote back. You're grinning for the rest of the week.",
+        "healthChange": 0,
+        "happinessChange": 18,
+        "smartsChange": 0,
+        "looksChange": 2
+      },
+      {
+        "text": "Act cool and ignore them",
+        "outcomeText": "You played it so cool they thought you disliked them.",
+        "healthChange": 0,
+        "happinessChange": -8,
+        "smartsChange": 2,
+        "looksChange": 0
+      },
+      {
+        "text": "Tell your best friend",
+        "outcomeText": "Your friend immediately blabbed to the whole hallway, making you mortified.",
+        "healthChange": 0,
+        "happinessChange": -15,
+        "smartsChange": 3,
+        "looksChange": -1
+      }
+    ]
+  },
+  {
+    "title": "School Party",
+    "description": "You got invited to a house party this weekend. Your friends are pushing you to come.",
+    "minAge": 12,
+    "maxAge": 18,
+    "repeatable": true,
+    "choices": [
+      {
+        "text": "Go to the party",
+        "outcomeText": "You went, stayed up too late, and had an unforgettable time with your friends.",
+        "healthChange": -2,
+        "happinessChange": 20,
+        "smartsChange": -1,
+        "looksChange": 2
+      },
+      {
+        "text": "Stay home and study",
+        "outcomeText": "You skipped the noise and aced the material for your upcoming exam.",
+        "healthChange": 1,
+        "happinessChange": -6,
+        "smartsChange": 7,
+        "looksChange": 0
+      },
+      {
+        "text": "Ask your parents for permission",
+        "outcomeText": "They immediately said no. You spent the night scrolling through party photos.",
+        "healthChange": 0,
+        "happinessChange": -12,
+        "smartsChange": 1,
+        "looksChange": 0
+      }
+    ]
+  },
+  {
+    "title": "First Part-Time Job",
+    "description": "A local café is hiring on weekends. It's not glamorous, but it pays.",
+    "minAge": 15,
+    "maxAge": 19,
+    "repeatable": false,
+    "choices": [
+      {
+        "text": "Take the job",
+        "outcomeText": "Your feet hurt after every shift, but earning your own money feels great.",
+        "healthChange": -2,
+        "happinessChange": 10,
+        "smartsChange": 5,
+        "looksChange": 0
+      },
+      {
+        "text": "Focus on school instead",
+        "outcomeText": "You passed on the paycheck and put the extra hours into your grades.",
+        "healthChange": 0,
+        "happinessChange": 2,
+        "smartsChange": 8,
+        "looksChange": 0
+      },
+      {
+        "text": "Apply, then skip the interview",
+        "outcomeText": "You slept right through the interview and got blacklisted from the café.",
+        "healthChange": 2,
+        "happinessChange": -5,
+        "smartsChange": -4,
+        "looksChange": 0
+      }
+    ]
+  },
+  {
+    "title": "Driving Test",
+    "description": "Your driving test is tomorrow. One bad parallel park and you're walking.",
+    "minAge": 17,
+    "maxAge": 18,
+    "repeatable": false,
+    "choices": [
+      {
+        "text": "Study the traffic rules all night",
+        "outcomeText": "You barely slept, but you nailed every question and passed on the first try.",
+        "healthChange": -3,
+        "happinessChange": 20,
+        "smartsChange": 10,
+        "looksChange": -2
+      },
+      {
+        "text": "Watch a few YouTube tutorials",
+        "outcomeText": "A few smart tips saved you during the test. You got your license!",
+        "healthChange": 0,
+        "happinessChange": 14,
+        "smartsChange": 6,
+        "looksChange": 0
+      },
+      {
+        "text": "Wing it",
+        "outcomeText": "You clipped a cone five minutes in and failed immediately.",
+        "healthChange": 0,
+        "happinessChange": -14,
+        "smartsChange": -5,
+        "looksChange": 0
+      }
+    ]
+  },
+  {
+    "title": "Graduation",
+    "description": "You've officially graduated from high school. Time to decide what comes next.",
+    "minAge": 18,
+    "maxAge": 18,
+    "repeatable": false,
+    "choices": [
+      {
+        "text": "Apply to colleges",
+        "outcomeText": "You sent out applications and landed a few solid acceptance letters.",
+        "healthChange": 0,
+        "happinessChange": 10,
+        "smartsChange": 8,
+        "looksChange": 0
+      },
+      {
+        "text": "Jump straight into the workforce",
+        "outcomeText": "You skipped college and quickly picked up a couple of job offers.",
+        "healthChange": -2,
+        "happinessChange": 8,
+        "smartsChange": 4,
+        "looksChange": 0
+      },
+      {
+        "text": "Take a gap year to celebrate",
+        "outcomeText": "You put plans on hold and spent the summer living it up with friends.",
+        "healthChange": 2,
+        "happinessChange": 22,
+        "smartsChange": -4,
+        "looksChange": 2
+      }
+    ]
+  },
+  {
+    "title": "Moving Out",
+    "description": "You have the chance to move into your own cramped little apartment.",
+    "minAge": 18,
+    "maxAge": 25,
+    "repeatable": false,
+    "choices": [
+      {
+        "text": "Move out on your own",
+        "outcomeText": "You're eating instant noodles on the floor, but the freedom is unbeatable.",
+        "healthChange": -2,
+        "happinessChange": 18,
+        "smartsChange": 6,
+        "looksChange": 0
+      },
+      {
+        "text": "Move in with roommates",
+        "outcomeText": "Rent is cheaper and there's always someone around, even if the dishes pile up.",
+        "healthChange": 0,
+        "happinessChange": 12,
+        "smartsChange": 4,
+        "looksChange": 0
+      },
+      {
+        "text": "Stay with your parents",
+        "outcomeText": "You saved a ton of money and ate home-cooked meals every night.",
+        "healthChange": 3,
+        "happinessChange": 4,
+        "smartsChange": 3,
+        "looksChange": 0
+      }
+    ]
+  },
+  {
+    "title": "Career Crossroads",
+    "description": "A competitor offered you a higher-paying job, but it comes with brutal hours.",
+    "minAge": 24,
+    "maxAge": 45,
+    "repeatable": true,
+    "choices": [
+      {
+        "text": "Take the new job",
+        "outcomeText": "Your career jumped forward, though your stress levels definitely noticed.",
+        "healthChange": -5,
+        "happinessChange": 8,
+        "smartsChange": 6,
+        "looksChange": -2
+      },
+      {
+        "text": "Stay put and enjoy work-life balance",
+        "outcomeText": "You kept your evenings free and stayed relaxed.",
+        "healthChange": 4,
+        "happinessChange": 10,
+        "smartsChange": 0,
+        "looksChange": 2
+      },
+      {
+        "text": "Use the offer to negotiate a raise",
+        "outcomeText": "It worked! Your boss matched the offer without changing your hours.",
+        "healthChange": 2,
+        "happinessChange": 18,
+        "smartsChange": 8,
+        "looksChange": 0
+      }
+    ]
+  },
+  {
+    "title": "Health Scare",
+    "description": "Something feels seriously off with your health. Your body is telling you to slow down.",
+    "minAge": 25,
+    "maxAge": 75,
+    "repeatable": true,
+    "choices": [
+      {
+        "text": "See a doctor and rest",
+        "outcomeText": "You caught the issue early, took time off, and started feeling better.",
+        "healthChange": 6,
+        "happinessChange": -4,
+        "smartsChange": 4,
+        "looksChange": 0
+      },
+      {
+        "text": "Ignore it and push through",
+        "outcomeText": "You refused to slow down, and the symptoms only got worse.",
+        "healthChange": -12,
+        "happinessChange": -15,
+        "smartsChange": -3,
+        "looksChange": -5
+      },
+      {
+        "text": "Take random pills from the cabinet",
+        "outcomeText": "Mixing leftover meds without a clue was a terrible call. You feel awful.",
+        "healthChange": -20,
+        "happinessChange": -18,
+        "smartsChange": -8,
+        "looksChange": -6
+      }
+    ]
+  },
+  {
+    "title": "Midlife Crisis",
+    "description": "You woke up wondering where the last twenty years went and suddenly crave a drastic change.",
+    "minAge": 40,
+    "maxAge": 55,
+    "repeatable": false,
+    "choices": [
+      {
+        "text": "Buy a flashy sports car",
+        "outcomeText": "It's completely impractical, but driving with the top down feels amazing.",
+        "healthChange": 0,
+        "happinessChange": 20,
+        "smartsChange": -5,
+        "looksChange": 5
+      },
+      {
+        "text": "Start training for a marathon",
+        "outcomeText": "You swapped late nights for early runs and feel ten years younger.",
+        "healthChange": 15,
+        "happinessChange": 12,
+        "smartsChange": 4,
+        "looksChange": 8
+      },
+      {
+        "text": "Overthink it and do nothing",
+        "outcomeText": "You spiraled for a week and went right back to your old routine.",
+        "healthChange": -2,
+        "happinessChange": -12,
         "smartsChange": 0,
         "looksChange": 0
       }
     ]
   },
   {
-    "title": "School Party",
-    "description": "You were invited to a school party. Your friends ask if you're going.",
-    "minAge": 12,
-    "maxAge": 18,
+    "title": "Bucket List Trip",
+    "description": "You finally have the chance to visit the one place you've always dreamed of seeing.",
+    "minAge": 50,
+    "maxAge": 80,
     "repeatable": true,
     "choices": [
       {
-        "text": "Agree and go",
-        "outcomeText": "You went to the party and had fun with your friends.",
-        "healthChange": 0,
-        "happinessChange": 20,
-        "smartsChange": 0,
-        "looksChange": 0
-      },
-      {
-        "text": "Stay at home and study",
-        "outcomeText": "You stayed at home and improved your counting skills.",
-        "healthChange": 0,
-        "happinessChange": -5,
+        "text": "Go all out on the trip",
+        "outcomeText": "You soaked up every moment and came home with stories for life.",
+        "healthChange": 3,
+        "happinessChange": 25,
         "smartsChange": 5,
+        "looksChange": 2
+      },
+      {
+        "text": "Keep it local to stay comfortable",
+        "outcomeText": "It wasn't the grand adventure you imagined, but it was peaceful and easy.",
+        "healthChange": 4,
+        "happinessChange": 8,
+        "smartsChange": 1,
         "looksChange": 0
       },
       {
-        "text": "Ask parents for permission",
-        "outcomeText": "You asked your parents for permission and they refused. You stayed at home and received photos of the party from your friends",
+        "text": "Put it off until next year",
+        "outcomeText": "You stayed home and quietly regretted not booking the flight.",
         "healthChange": 0,
         "happinessChange": -10,
         "smartsChange": 0,
         "looksChange": 0
+      }
+    ]
+  },
+  {
+    "title": "Retirement",
+    "description": "After decades of working, you've officially reached retirement age. What's the plan?",
+    "minAge": 65,
+    "maxAge": 70,
+    "repeatable": false,
+    "choices": [
+      {
+        "text": "Enjoy your golden years",
+        "outcomeText": "You turned off your alarm for good and settled into a relaxed, happy routine.",
+        "healthChange": 6,
+        "happinessChange": 25,
+        "smartsChange": 0,
+        "looksChange": 2
+      },
+      {
+        "text": "Keep working part-time",
+        "outcomeText": "You stayed sharp and social by picking up a light schedule.",
+        "healthChange": -2,
+        "happinessChange": 8,
+        "smartsChange": 8,
+        "looksChange": 0
+      },
+      {
+        "text": "Pick up a totally new hobby",
+        "outcomeText": "You dove into painting and gardening and made a whole new circle of friends.",
+        "healthChange": 5,
+        "happinessChange": 20,
+        "smartsChange": 6,
+        "looksChange": 2
       }
     ]
   }
