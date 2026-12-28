@@ -2,7 +2,9 @@ package com.lifesim.engine;
 
 import static org.junit.jupiter.api.Assertions.*;
 import com.lifesim.model.Choice;
+import com.lifesim.model.LifeEvent;
 import org.junit.jupiter.api.Test;
+import java.util.Optional;
 
 import java.util.Locale;
 
@@ -38,5 +40,19 @@ public class GameEngineTest {
 
         gameEngine.getPlayer().addHealth(+500);
         assertEquals(100, gameEngine.getPlayer().getHealth());
+    }
+
+    @Test
+    void mandatoryEventAlwaysHappens() {
+        GameEngine gameEngine = new GameEngine();
+
+        //min age for mandatory event (lost tooth)
+        for (int i = 0; i < 5; i++) {
+            gameEngine.ageUp();
+        }
+
+        Optional<LifeEvent> event = gameEngine.pickEventForCurrentAge();
+        assertTrue(event.isPresent());
+        assertTrue(event.get().mandatory());
     }
 }
