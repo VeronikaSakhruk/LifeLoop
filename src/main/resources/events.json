@@ -5,6 +5,7 @@
     "minAge": 4,
     "maxAge": 25,
     "repeatable": true,
+    "mandatory": false,
     "choices": [
       {
         "text": "Pet it",
@@ -33,11 +34,12 @@
     ]
   },
   {
-    "title": "Lost Tooth",
+    "title": "First Lost Tooth",
     "description": "One of your baby teeth finally wiggled loose and popped right out.",
     "minAge": 5,
     "maxAge": 11,
-    "repeatable": true,
+    "repeatable": false,
+    "mandatory": true,
     "choices": [
       {
         "text": "Put it under the pillow",
@@ -71,6 +73,7 @@
     "minAge": 6,
     "maxAge": 6,
     "repeatable": false,
+    "mandatory": true,
     "choices": [
       {
         "text": "Listen closely to the teacher",
@@ -104,6 +107,7 @@
     "minAge": 10,
     "maxAge": 15,
     "repeatable": false,
+    "mandatory": false,
     "choices": [
       {
         "text": "Pass them a note",
@@ -137,6 +141,7 @@
     "minAge": 12,
     "maxAge": 18,
     "repeatable": true,
+    "mandatory": false,
     "choices": [
       {
         "text": "Go to the party",
@@ -170,6 +175,7 @@
     "minAge": 15,
     "maxAge": 19,
     "repeatable": false,
+    "mandatory": false,
     "choices": [
       {
         "text": "Take the job",
@@ -203,6 +209,7 @@
     "minAge": 17,
     "maxAge": 18,
     "repeatable": false,
+    "mandatory": false,
     "choices": [
       {
         "text": "Study the traffic rules all night",
@@ -236,6 +243,7 @@
     "minAge": 18,
     "maxAge": 18,
     "repeatable": false,
+    "mandatory": true,
     "choices": [
       {
         "text": "Apply to colleges",
@@ -269,6 +277,7 @@
     "minAge": 18,
     "maxAge": 25,
     "repeatable": false,
+    "mandatory": false,
     "choices": [
       {
         "text": "Move out on your own",
@@ -302,6 +311,7 @@
     "minAge": 24,
     "maxAge": 45,
     "repeatable": true,
+    "mandatory": false,
     "choices": [
       {
         "text": "Take the new job",
@@ -335,6 +345,7 @@
     "minAge": 25,
     "maxAge": 75,
     "repeatable": true,
+    "mandatory": false,
     "choices": [
       {
         "text": "See a doctor and rest",
@@ -368,6 +379,7 @@
     "minAge": 40,
     "maxAge": 55,
     "repeatable": false,
+    "mandatory": false,
     "choices": [
       {
         "text": "Buy a flashy sports car",
@@ -401,6 +413,7 @@
     "minAge": 50,
     "maxAge": 80,
     "repeatable": true,
+    "mandatory": false,
     "choices": [
       {
         "text": "Go all out on the trip",
@@ -434,6 +447,7 @@
     "minAge": 65,
     "maxAge": 70,
     "repeatable": false,
+    "mandatory": true,
     "choices": [
       {
         "text": "Enjoy your golden years",

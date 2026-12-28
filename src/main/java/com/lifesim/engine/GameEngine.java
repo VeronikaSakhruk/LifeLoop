@@ -26,18 +26,28 @@ public class GameEngine {
     }
 
     public Optional<LifeEvent> pickEventForCurrentAge() {
-        double randomEventChance = Math.random();
-
-        if(randomEventChance > EVENT_CHANCE) {
-            return Optional.empty();
-        }
-
         List<LifeEvent> availableEvents = eventLibrary.getEventsForAge(player.getAge())
                 .stream()
                 .filter(event -> !seenEvents.contains(event.title()))
                 .toList();
 
         if(availableEvents.isEmpty()) {
+            return Optional.empty();
+        }
+
+        List<LifeEvent> mandatoryEvents = availableEvents.stream()
+                .filter(LifeEvent::mandatory)
+                .toList();
+
+        if (!mandatoryEvents.isEmpty()) {
+            LifeEvent mandatoryEvent = mandatoryEvents.get(0);
+            if (!mandatoryEvent.repeatable()) {
+                seenEvents.add(mandatoryEvent.title());
+            }
+            return Optional.of(mandatoryEvent);
+        }
+
+        if (Math.random() > EVENT_CHANCE) {
             return Optional.empty();
         }
 

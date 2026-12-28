@@ -7,6 +7,7 @@ public record LifeEvent(
     String description,
     int minAge,
     int maxAge,
-    List<Choice> choices,
-    boolean repeatable
+    boolean repeatable,
+    boolean mandatory,
+    List<Choice> choices
 ) {}
